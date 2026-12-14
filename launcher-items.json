@@ -1,0 +1,81 @@
+{
+  "items": [
+    {
+      "title": "Visual Studio Code",
+      "subtitle": "Code editing. Redefined.",
+      "target": "code",
+      "category": "App",
+      "glyph": "\uE70F"
+    },
+    {
+      "title": "Windows Terminal",
+      "subtitle": "Command line, PowerShell & WSL",
+      "target": "wt.exe",
+      "category": "App",
+      "glyph": "\uE756"
+    },
+    {
+      "title": "Google Chrome",
+      "subtitle": "Fast, secure web browser",
+      "target": "chrome.exe",
+      "category": "App",
+      "glyph": "\uE774"
+    },
+    {
+      "title": "Steam",
+      "subtitle": "Your games library",
+      "target": "steam://open/main",
+      "category": "App",
+      "glyph": "\uE7FC"
+    },
+    {
+      "title": "Spotify",
+      "subtitle": "Music and podcasts",
+      "target": "spotify:",
+      "category": "App",
+      "glyph": "\uE8D6"
+    },
+    {
+      "title": "Discord",
+      "subtitle": "Voice and chat",
+      "target": "discord:",
+      "category": "App",
+      "glyph": "\uE91C"
+    },
+    {
+      "title": "GitHub",
+      "subtitle": "https://github.com",
+      "target": "https://github.com",
+      "category": "Web",
+      "glyph": "\uE774"
+    },
+    {
+      "title": "ChatGPT",
+      "subtitle": "https://chatgpt.com",
+      "target": "https://chatgpt.com",
+      "category": "Web",
+      "glyph": "\uE774"
+    },
+    {
+      "title": "YouTube",
+      "subtitle": "https://youtube.com",
+      "target": "https://youtube.com",
+      "category": "Web",
+      "glyph": "\uE714"
+    },
+    {
+      "title": "Downloads",
+      "subtitle": "Open Downloads folder",
+      "target": "shell:Downloads",
+      "category": "Folder",
+      "glyph": "\uE8B7"
+    },
+    {
+      "title": "Documents",
+      "subtitle": "Open Documents folder",
+      "target": "shell:Personal",
+      "category": "Folder",
+      "glyph": "\uE8B7"
+    }
+  ]
+}
